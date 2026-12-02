@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --brand-primary: #1E293B;
+  --brand-surface: #F1F5F9;
+  --brand-accent: #2563EB;
+  --brand-primary-fg: #FFFFFF;
+  --brand-accent-fg: #FFFFFF;
+  --app-bg: #F8FAFC;
+  --card-bg: #FFFFFF;
+  --text-primary: #0F172A;
+  --text-muted: #64748B;
+  --border-subtle: #E2E8F0;
+  --border-strong: #CBD5E1;
+}
+
+body {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.55;
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.font-mono, .num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.erp-sidebar {
+  background: var(--brand-primary);
+  color: var(--brand-primary-fg);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  transition: background-color 0.2s ease, width 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.erp-sidebar a { color: var(--brand-primary-fg); }
+.erp-sidebar .nav-item {
+  opacity: 0.78;
+  transition: opacity 0.15s ease, background-color 0.15s ease;
+}
+.erp-sidebar .nav-item:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.08);
+}
+.erp-sidebar .nav-item.active {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.14);
+  font-weight: 600;
+}
+
+.erp-content {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background-color 0.2s ease;
+}
+
+.erp-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+.brand-btn {
+  background: var(--brand-primary);
+  color: var(--brand-primary-fg);
+}
+.brand-btn:hover { filter: brightness(1.08); }
+.accent-btn {
+  background: var(--brand-accent);
+  color: var(--brand-accent-fg);
+}
+.accent-bar { background: var(--brand-accent); }
+.brand-text { color: var(--brand-primary); }
+.brand-border { border-color: var(--brand-primary); }
+
+.erp-table th {
+  height: 38px;
+  padding: 0 12px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  background: var(--brand-surface);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.erp-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+.erp-table tr:last-child td {
+  border-bottom: none;
+}
+.erp-table tr:hover td {
+  background: color-mix(in srgb, var(--brand-surface) 55%, transparent);
+}
+.erp-table td.n, .erp-table th.n {
+  text-align: right;
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Eye-care Dark Mode (Midnight Zen) surface harmony */
+html.theme-dark .bg-white {
+  background-color: var(--card-bg);
+  color: var(--text-primary);
+}
+html.theme-dark .bg-slate-50 {
+  background-color: #162032;
+}
+html.theme-dark .border,
+html.theme-dark .border-b,
+html.theme-dark .border-t,
+html.theme-dark .border-slate-200,
+html.theme-dark .border-slate-300 {
+  border-color: var(--border-subtle);
+}
+html.theme-dark .text-slate-900,
+html.theme-dark .text-slate-800,
+html.theme-dark .text-slate-700 {
+  color: var(--text-primary);
+}
+html.theme-dark .text-slate-600,
+html.theme-dark .text-slate-500 {
+  color: var(--text-muted);
+}
+
+.kanban-col { background: var(--brand-surface); }
+.scroll-thin::-webkit-scrollbar { width: 6px; height: 6px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+
+.mobile-shell { max-width: 520px; margin: 0 auto; min-height: 100vh; background: var(--app-bg); }
+.mobile-tile { min-height: 88px; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fadeUp 0.2s cubic-bezier(0.16, 1, 0.3, 1) both; }
+

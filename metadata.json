@@ -1,0 +1,6 @@
+{
+  "name": "JKEE EPC ERP",
+  "description": "Multi-company Electrical & Civil EPC lifecycle ERP platform from tender to closure.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
