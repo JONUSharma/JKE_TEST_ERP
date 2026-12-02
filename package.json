@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "tsx server.ts",
     "build": "vite build",
-    "start": "node server.ts",
+    "start": "tsx server.ts",
     "lint": "node --check server.ts && node --check server/core.ts && node --check server/seed.ts && node --check server/routes.ts"
   },
   "dependencies": {

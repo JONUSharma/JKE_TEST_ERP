@@ -1,7 +1,7 @@
 import axios from "axios";
 import * as outbox from "./outbox";
 
-export const BASE = "";
+export const BASE = (import.meta.env.VITE_API_URL || "").replace(/\/+$/, "");
 export const API = `${BASE}/api`;
 export const api = axios.create({ baseURL: API });
 
